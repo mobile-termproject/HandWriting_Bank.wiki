@@ -2,7 +2,7 @@
 
 #
 
-### [Introduction]()
+### [Introduction](https://github.com/mobile-termproject/Mobile_Term/wiki/Introduction)
 ### [Contents]()
 ### [Technology]()
 ### [Member information & Role]()
