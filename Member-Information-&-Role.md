@@ -1,4 +1,4 @@
-##  Member information
+##  Information
 곽수빈/ Department of Software / 201532716 / starfishda@naver.com
 
 최진경 / Department of Software / 201735891 / twin7014@naver.com
