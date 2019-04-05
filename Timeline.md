@@ -10,7 +10,7 @@
 
 4/29 ~ 5/5 : Crawling Gachon University login, Splash Screen
 
-5/6 ~ 5/22 : PDF and Record Fuction Implementation
+5/6 ~ 5/22 : PDF and Record Function Implementation
 
 5/23 ~ 5/31 : Exam Function, Debugging 
 
