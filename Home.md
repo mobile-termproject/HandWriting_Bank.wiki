@@ -4,6 +4,6 @@
 
 ### [Introduction](https://github.com/mobile-termproject/Mobile_Term/wiki/Introduction)
 ### [Contents](https://github.com/mobile-termproject/Mobile_Term/wiki/Contents)
-### [Technology]()
+### [Technology](https://github.com/mobile-termproject/Mobile_Term/wiki/Technology)
 ### [Member information & Role]()
 ### [Timeline]()
