@@ -1,4 +1,4 @@
-![](https://github.com/choijinkyung/mobile-termproject/blob/master/필키 뱅크.PNG)
+![](https://github.com/choijinkyung/mobile-termproject/blob/master/main.PNG)
 
 # Welcome to 필기 뱅크 ! 
 
