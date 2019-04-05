@@ -1,9 +1,8 @@
-![](https://github.com/choijinkyung/mobile-termproject/blob/master/main.PNG)
+![](https://github.com/mobile-termproject/Mobile_Term/blob/master/main.PNG)
 
-# Welcome to 필기 뱅크 ! 
+#
 
-
-### [What is 필기뱅크?](https://github.com/choijinkyung/TINC/wiki/What-is-TINC%3F)
-### [Technology](https://github.com/choijinkyung/TINC/wiki/Technology)
-### [Member information & Role](https://github.com/choijinkyung/TINC/wiki/Member-Information-&-Role)
-### [Timeline](https://github.com/choijinkyung/TINC/wiki/Timeline)
+### [Introduction]()
+### [Technology]()
+### [Member information & Role]()
+### [Timeline]()
