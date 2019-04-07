@@ -11,7 +11,7 @@
 
 
 ## Folder Activity
-**call up a file in a folder on your phone.**
+**Call up a file in a folder on your phone.**
 
 <img src="https://user-images.githubusercontent.com/44565579/55685113-83eb2f80-598d-11e9-8a7e-29a5ec3379c0.jpg" width="30%">
 <img src="https://user-images.githubusercontent.com/44565579/55685114-864d8980-598d-11e9-91d7-eab9bfc31882.jpg" width="30%">
