@@ -4,7 +4,7 @@
 <img src="https://user-images.githubusercontent.com/44565579/55685084-51413700-598d-11e9-9a9a-5ab4eacf4694.jpg" width="30%">
 
 ## Book Activity
-** Main Bookcase Screen -----> Add the book ----->  Screen that added the book.**
+**Main Bookcase Screen -----> Add the book ----->  Screen that added the book.**
 
 <img src="https://user-images.githubusercontent.com/44565579/55685092-5bfbcc00-598d-11e9-8c50-321a636b13f3.jpg" width="30%">
 <img src="https://user-images.githubusercontent.com/44565579/55685089-57cfae80-598d-11e9-8c22-0e5fea76522b.jpg" width="30%">
