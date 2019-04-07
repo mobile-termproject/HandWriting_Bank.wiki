@@ -1,9 +1,6 @@
-* Google Login and Firebase
-* Crawling required to retrieve various information
-* Directory access
-* Open Source - Github
-* Canvas View 
-* Services to execute recordings in the background
+## Technology
+
+![tech](https://user-images.githubusercontent.com/44565579/55685860-c31d7e80-5995-11e9-87fb-a2d47e3e1cf9.jpg)
 
 
 ***
