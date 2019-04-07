@@ -19,7 +19,7 @@
 
 
 ## Crawling
-**Login with Gachon University ID -->** **7. The folder name can be automatically generated after selecting the list of classes you are taking.**
+**Login with Gachon University ID** <br> **-->  The folder name can be automatically generated after selecting the list of classes you are taking.**
 
 <img src="https://user-images.githubusercontent.com/44565579/55685098-6918bb00-598d-11e9-9de5-4e4a349210d8.jpg" width="30%">
 <img src="https://user-images.githubusercontent.com/44565579/55685100-6ae27e80-598d-11e9-93ee-5bef13700cbb.jpg" width="30%">
@@ -34,7 +34,7 @@
 
 
 ## Record Function
-**In the background, it is also possible to write and record at the same time. -->The recording name is saved as the [Date]PDF file name or the [Date]folder name.** 
+**In the background, it is also possible to write and record at the same time. <br>--->The recording name is saved as the [Date]PDF file name or the [Date]folder name.** 
 
 <img src="https://user-images.githubusercontent.com/44565579/55685126-a11ffe00-598d-11e9-8955-eb8315b8ea04.jpg" width="30%">
 <img src="https://user-images.githubusercontent.com/44565579/55685125-a11ffe00-598d-11e9-8d92-1d14e89dd31b.jpg" width="30%">
