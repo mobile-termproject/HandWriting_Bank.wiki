@@ -1,7 +1,6 @@
 ## Splash Activity
 1. 구글 로그인을 통해 로그인을 한다
-![01_로그인](https://user-images.githubusercontent.com/44565579/55685084-51413700-598d-11e9-9a9a-5ab4eacf4694.jpg)
-
+<img src="https://user-images.githubusercontent.com/44565579/55685084-51413700-598d-11e9-9a9a-5ab4eacf4694.jpg" width="40%">
 ## Book Activity
 2. 메인 책장 화면이다. 
 ![03_책만들기 전](https://user-images.githubusercontent.com/44565579/55685092-5bfbcc00-598d-11e9-8c50-321a636b13f3.jpg)
