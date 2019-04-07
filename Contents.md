@@ -8,7 +8,7 @@
 
 <img src="https://user-images.githubusercontent.com/44565579/55685092-5bfbcc00-598d-11e9-8c50-321a636b13f3.jpg" width="30%">
 <img src="https://user-images.githubusercontent.com/44565579/55685089-57cfae80-598d-11e9-8c22-0e5fea76522b.jpg" width="30%">
-<img src="https://user-images.githubusercontent.com/44565579/55685096-628a4380-598d-11e9-8c0b-4c75e4a7088c.jpg" width="30%">
+
 
 ## Folder Activity
 **call up a file in a folder on your phone.**
