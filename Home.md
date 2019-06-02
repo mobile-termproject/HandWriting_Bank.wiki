@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/44565579/55686119-59eb3a80-5998-11e9-828d-e705817ca845.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44565579/58763136-27258300-8592-11e9-98c0-ff9fe198a7c1.png" width="60%">
 
 
 ### [Introduction](https://github.com/mobile-termproject/Mobile_Term/wiki/Introduction)
