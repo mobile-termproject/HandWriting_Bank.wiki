@@ -1,13 +1,13 @@
 ## Splash Activity
 **Log in through Google login**
 
-<img src="https://user-images.githubusercontent.com/44565579/58761169-136f2200-857c-11e9-876a-a631a6bd2713.png" width="20%">
+<img src="https://user-images.githubusercontent.com/44565579/58761169-136f2200-857c-11e9-876a-a631a6bd2713.png" width="32%">
 
 ## Main Activity
 **Main Screen -----> Add the folder ----->  Screen that added the folder.**
 
-<img src="https://user-images.githubusercontent.com/44565579/58761127-84620a00-857b-11e9-86eb-296c45de0335.png" width="30%">
-<img src="https://user-images.githubusercontent.com/44565579/58761126-77451b00-857b-11e9-86ba-c46ef50223d0.png" width="30%">
+<img src="https://user-images.githubusercontent.com/44565579/58761127-84620a00-857b-11e9-86eb-296c45de0335.png" width="32%">
+<img src="https://user-images.githubusercontent.com/44565579/58761126-77451b00-857b-11e9-86ba-c46ef50223d0.png" width="32%">
 
 
 ## Folder Activity
