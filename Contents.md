@@ -29,7 +29,7 @@ width="32%">
 ## PDF Activity
 **Open the PDF File  ----->  Can be written brush **
 
-<img src="https://user-images.githubusercontent.com/44565579/58761168-0f430480-857c-11e9-8687-6e56e0b80e17.png" width="40%">
+<img src="https://user-images.githubusercontent.com/44565579/58761168-0f430480-857c-11e9-8687-6e56e0b80e17.png" width="70%">
 
 
 ## Record Function
