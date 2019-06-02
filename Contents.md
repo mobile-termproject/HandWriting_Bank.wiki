@@ -29,7 +29,7 @@ width="32%">
 ## PDF Activity
 **Open the PDF File  ----->  Can be written brush **
 
-<img src="https://user-images.githubusercontent.com/44565579/58761168-0f430480-857c-11e9-8687-6e56e0b80e17.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44565579/58761168-0f430480-857c-11e9-8687-6e56e0b80e17.png" width="75%">
 
 
 ## Record Function
@@ -42,6 +42,6 @@ width="32%">
 ## Exam Function
 **Make test papers with PDF.**
 
-<img src="https://user-images.githubusercontent.com/44565579/58761109-4664e600-857b-11e9-8a49-8bb60a8e2112.png" width="40%">
-<img src="https://user-images.githubusercontent.com/44565579/58761111-48c74000-857b-11e9-92fe-5e97e30cb042.png" width="40%">
+<img src="https://user-images.githubusercontent.com/44565579/58761109-4664e600-857b-11e9-8a49-8bb60a8e2112.png" width="75%">
+<img src="https://user-images.githubusercontent.com/44565579/58761111-48c74000-857b-11e9-92fe-5e97e30cb042.png" width="75%">
 
