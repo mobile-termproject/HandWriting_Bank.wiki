@@ -1,6 +1,6 @@
 ## Technology
 
-<img width="587" alt="tech" src="https://user-images.githubusercontent.com/44565579/55685935-74241900-5996-11e9-9817-4ce305f30417.PNG">
+<img width="587" alt="tech" src="https://user-images.githubusercontent.com/44565579/58763240-538dcf00-8593-11e9-8c95-1514aa95f008.png">
 
 <br><br><br>
 
